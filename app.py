@@ -3,6 +3,7 @@
 
 import streamlit as st
 import pandas as pd
+import matplotlib.pyplot as plt
 
 # Cấu hình trang
 st.set_page_config(
@@ -114,8 +115,8 @@ st.markdown(
     """
     <div style="text-align: center; color: gray;
                 font-size: 12px;">
-        Người tạo: THAY_TEN_CUA_BAN |
-        MSSV: THAY_MSSV_CUA_BAN
+        Người tạo: Cao Việt Thắng |
+        MSSV: 044208009380
     </div>
     """,
     unsafe_allow_html=True
